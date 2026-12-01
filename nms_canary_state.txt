@@ -1,4 +1,4 @@
-Baka-SU/BakaSU main 6a9851e06ef5173af3f9b4c22231817bec5bb828 (BakaSU root impl)
+Baka-SU/BakaSU main 44011d7bfb16c2a1fce585c4614128b8f10e780b (BakaSU root impl)
 Bouteillepleine/NoMount-Suite main b5cc7da1875f934cf01044eca1c80e30b7f9e59e (Prism engine src)
 Bouteillepleine/kernel_patches main 3e3de6b78c21625482815f535b9615370641291f (our _ghost/_pathhide/_hook)
 KernelSU-Next/KernelSU-Next dev 86be765ee431b7d209de566d1503242d154c6ff2 (KSUN root impl)
